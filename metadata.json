@@ -1,0 +1,8 @@
+{
+  "name": "QUẢN LÝ CÔNG VIỆC",
+  "description": "Ứng dụng quản lý công việc cá nhân trên điện thoại, kết nối Google Sheets qua Google Apps Script, hỗ trợ PWA và đóng gói Android APK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
